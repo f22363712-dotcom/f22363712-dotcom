@@ -1,132 +1,115 @@
 <p align="center">
-  <img src="https://img.shields.io/github/followers/f22363712-dotcom?style=for-the-badge&logo=github&label=GitHub&color=333" />
-  <img src="https://img.shields.io/badge/Blog-wisdomprime.com-FF5D01?style=for-the-badge&logo=astro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-00C853?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
+  <img src="https://img.shields.io/github/followers/f22363712-dotcom?style=for-the-badge&logo=github&label=GitHub&color=333" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Blog-wisdomprime.com-FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Blog" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/MCP-18181B?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
 </p>
 
 ---
 
 # 你好，我是 Fang 👋
 
-### 🧠 把 AI 变成可运行的自动化流水线 · 把知识变成可持续的系统
+### 🧭 构建可掌控的人机共创工具、Agent 工作流与可持续知识系统
 
-目前关注：`AI Automation` · `Vibe Coding` · `Obsidian` · `n8n / Windmill` · `Knowledge Management` · `International Politics & Economics`
+目前关注：`Human-AI Dev Tooling` · `MCP` · `Agent Engineering` · `Windmill / n8n` · `Obsidian` · `International Politics & Economics`
 
 ---
 
-🔥 **Recently**: [FBD Skill 集合](https://github.com/f22363712-dotcom/fbd-skill) — 刚发布 v1.2.0，新增 skill-review 技能审查器和 postmortem-note 复盘笔记工具
+🔥 **Recently**: 开源 **[Compass v1.0](https://github.com/f22363712-dotcom/compass)** — 面向个人与团队 AI Coding 的实时交互纪要与低认知负载项目掌控台（`Apache-2.0` · `Zero-Deps MCP` · `Local-First`）
 
 ---
 
 ## 我在做什么
 
-- **AI Automation**：用 AI、脚本和工作流工具把重复决策、信息筛选和内容处理自动化。
-- **Knowledge Systems**：以 Obsidian 为核心，搭建能沉淀文章、项目、情报和复盘的个人知识系统。
-- **Personal Products**：围绕财富规划、关系管理和个人效率做小型数字产品实验。
-- **Writing / Digital Garden**：把工具实践、技术选择和长期思考写成文章。
+- **Human–AI Dev Tooling**：做“让人不用盯满屏 Diff 也能完全掌控项目进展与技术决策”的实时开发伴侣工具。
+- **Agent Workflows & Automation**：用脚本、MCP 与工作流引擎（Windmill / n8n）把重复决策、情报筛选与内容处理变成确定性流水线。
+- **Knowledge Systems**：以 Obsidian 为核心，搭建能持续沉淀项目复盘、外部情报与长期思考的个人数字系统。
+- **Writing / Digital Garden**：把工程踩坑、方法论对比与独立思考写成可检索的公开笔记。
 
 ---
 
-## Featured Projects
+## Featured Open-Source Projects
 
-### [FBD Skill Collection](https://github.com/f22363712-dotcom/fbd-skill) ![Python](https://img.shields.io/badge/-Markdown-000000) ![Claude Code](https://img.shields.io/badge/-Claude_Code-8B5CF6)
+### [Compass](https://github.com/f22363712-dotcom/compass) ![Python](https://img.shields.io/badge/-Python-3776AB) ![MCP](https://img.shields.io/badge/-MCP-18181B) ![Local-First](https://img.shields.io/badge/-Local--First-059669) ![License](https://img.shields.io/badge/-Apache--2.0-D97706)
 
-Claude Code 技能集合 —— 路由层 + 执行层双层架构。包含 project-compass 项目导航、sop-creator SOP 生成器、actor-reader 阅读框架、socratic-discuss 讨论伴侣、skill-review 技能审查器和 postmortem-note 复盘笔记。
+人与 AI 共同设计开发的**实时交互纪要与低认知负载项目掌控台**。从个人优先出发：在并行多窗口 AI 编程中，自动记录你和 Agent 做了什么、明确隔离“尚未拍板的待定思路”与“已确认的项目基准”，并提供 10px 悬停精准溯源、AST 代码上下文关联与一行即可切换的团队分歧裁决视图。
+
+**Tech**：Python Stdlib · Zero-Deps MCP Server · SQLite WAL · Vanilla JS (Swiss Brutalist UI) · AST Context Index
+
+🔗 [View on GitHub](https://github.com/f22363712-dotcom/compass)
+
+---
+
+### [FBD Skill Collection](https://github.com/f22363712-dotcom/fbd-skill) ![Markdown](https://img.shields.io/badge/-Markdown-000000) ![Claude Code](https://img.shields.io/badge/-Claude_Code-8B5CF6)
+
+面向编码 Agent 的路由层 + 执行层双层技能集合。涵盖项目导航、SOP 生成、阅读框架、苏格拉底讨论伴侣、技能审查器与复盘笔记工具。
 
 🔗 [View on GitHub](https://github.com/f22363712-dotcom/fbd-skill)
 
 ---
 
-### [my-automation](https://github.com/f22363712-dotcom/my-automation) ![Python](https://img.shields.io/badge/-Python-3776AB) ![n8n](https://img.shields.io/badge/-n8n-00C853) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-4F46E5)
+### [Focus — Attention Agent Showcase](https://github.com/f22363712-dotcom/focus-attention-agent-showcase) ![Agent](https://img.shields.io/badge/-AI_Agent-111827)
 
-两套已开源的个人 AI 自动化工作流，面向 Obsidian 用户和 AI 工具爱好者。
+Focus 专注力 Agent 的公开产品案例与真机交互演示。
 
-#### Decision Fatigue Terminator
-n8n + DeepSeek + Obsidian 的决策优先级助手。自动提取 Obsidian 中带 `#decision` 的事项，用 ICE 模型排序，并把下一步写回知识库。
-
-**Tech**：n8n · DeepSeek · Obsidian · Templater · Docker Compose
-
-#### Intelligence Collector
-Python + AnySearch + DeepSeek + Obsidian 的每日情报收集系统。每日收集 AI 技术、国际政治和经济信息，生成中文摘要与价值评级。
-
-**Tech**：Python · AnySearch · DeepSeek · Obsidian Local REST API · Windows Task Scheduler
-
-🔗 [View on GitHub](https://github.com/f22363712-dotcom/my-automation)
+🔗 [View on GitHub](https://github.com/f22363712-dotcom/focus-attention-agent-showcase)
 
 ---
 
-### [Blog Social Media Distribution](https://github.com/f22363712-dotcom/fbd-blog/tree/feat/content-distribution-pipeline) ![Astro](https://img.shields.io/badge/-Astro-FF5D01) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-4F46E5)
+## Behind-the-Scenes Systems
 
-把博客文章自动转译成多平台社媒分发资产的内容生产链路。博客部署后自动触发 GitHub Actions，为小红书、X、LinkedIn、知乎生成平台化文案和封面策略。
+除了上述开源工具外，我还在日常生产环境长期运行以下内部系统（架构复盘与实践笔记收录在个人博客中）：
 
-**Tech**：Astro · GitHub Actions · Windmill · DeepSeek · Feishu Bitable · Python
+| 系统方向 | 核心能力与解决的问题 | 技术栈 |
+|---|---|---|
+| **Obsidian 情报与决策系统** | 每日抓取技术与政经资讯做摘要评级；自动提取笔记 `#decision` 条目并用 ICE 模型排定下一步 | Windmill / n8n · Python · DeepSeek · Obsidian REST API |
+| **Astro 社媒内容分发流水线** | 博客部署后自动触发多平台资产转译，生成面向不同社区的文案与发布数据包 | Astro · GitHub Actions · Windmill · Python |
+| **个性化数字产品实验** | 围绕关系激励、个人效率与轻量目标规划构建可落地的小型 Web / PWA 实验 | Python · FastAPI · SQLite · PWA |
 
-🔗 [View on GitHub](https://github.com/f22363712-dotcom/fbd-blog/tree/feat/content-distribution-pipeline)
-
----
-
-### [Heart Rhythm — 心动积分系统](https://github.com/f22363712-dotcom/Heart-Rythm) ![Python](https://img.shields.io/badge/-Python-3776AB) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688) ![PWA](https://img.shields.io/badge/-PWA-5C3DC0)
-
-专为情侣设计的积分与奖励 Web 应用，将日常互动游戏化。FastAPI 后端 + Flask 前端，支持 PWA 离线访问和手机主屏安装。
-
-**Tech**：Python · FastAPI · Flask · SQLite · Bootstrap 5 · PWA
-
-🔗 [View on GitHub](https://github.com/f22363712-dotcom/Heart-Rythm)
-
----
-
-### [FBD Wealth — 个性化财富目标规划系统](https://github.com/f22363712-dotcom/FBD-Wealth) *(Private / In Progress)* ![Python](https://img.shields.io/badge/-Python-3776AB) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688) ![SQLite](https://img.shields.io/badge/-SQLite-003B57)
-
-基于 AI 的个人财富规划系统。从真实财富案例中构建结构化数据管道，用 LLM 将非结构化内容解析为标准化案例档案，通过 Fake Door 落地页验证需求。
-
-**Tech**：Python · SQLite · Redis · FastAPI · LLM
+📖 架构设计与复盘文章详见：**[岳峙亭渊 | 数字书斋](https://www.wisdomprime.com/)**
 
 ---
 
 ## Blog / Digital Garden
 
-我在这里记录工具实践、AI 自动化、知识管理和国际政经观察：
+我在这里记录工程实践、AI 工作流演进、知识管理与国际政经观察：
 
 **[岳峙亭渊 | 数字书斋](https://www.wisdomprime.com/)**
 
 一些代表性主题：
 
-- 个人情报系统 v2：从"能用"到"好用"的三次迭代
-- Obsidian 知识库构建
-- 个人博客自动化部署实践
-- 我如何搭建一个自动化社交媒体内容分发系统
+- 个人情报系统 v2：从“能用”到“好用”的三次迭代
 - AI 工程三层测试体系
-- emoji 正则表达式陷阱
 - 我为什么从 n8n 转向 Windmill
 - AI 编程助手的三种哲学
 - 从 Gateway 到 Learning Loop：AI Agent 的两种架构范式
+- emoji 正则表达式陷阱与个人博客自动化部署实践
 
 ---
 
 ## Tech Stack
 
-**Languages / Backend**  
+**Agent / Coding Ecosystems**  
+`MCP` · `Codex` · `Claude Code` · `Antigravity` · `AST Analysis` · `Eval Harness`
+
+**Languages / Backend / Data**  
 `Python` · `JavaScript` · `FastAPI` · `Flask` · `SQLite`
 
-**AI / Automation**  
-`Claude Code` · `DeepSeek` · `n8n` · `Windmill` · `AnySearch` · `MCP`
+**Automation / Knowledge**  
+`Windmill` · `n8n` · `Obsidian` · `Templater` · `Local REST API` · `Astro`
 
-**Knowledge / Writing**  
-`Obsidian` · `Templater` · `Local REST API` · `Markdown` · `Astro`
-
-**Infra / Product**  
-`Docker` · `GitHub` · `Railway` · `PWA` · `GitHub Actions`
+**Infra / Workflow**  
+`Docker` · `GitHub Actions` · `PWA` · `uv / uvx`
 
 ---
 
 ## Current Focus
 
-- 把个人知识库变成可持续运行的自动化系统
-- 用 Vibe Coding 快速验证个人产品想法
-- 构建 AI 工具链：从信息收集、决策、写作到发布
-- 关注 AI 技术进展与国际政治经济之间的相互影响
+- 打磨 **Compass**，让单人深度 AI Coding 的上下文、决策与待定思路真正实现可回溯、零接管负担
+- 探索多 Agent 协作与确定性工程门禁（PBR 审查、评测基线与自动化回归）
+- 保持“能每天自用”的极简工具链路，拒绝只停留在 Demo 页面的功能堆砌
+- 持续追踪 AI 技术演化与宏观政经结构变化
 
 ---
 
