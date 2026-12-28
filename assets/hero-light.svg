@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 218" width="100%" role="img" aria-label="Fang - AI Product Engineer and Deterministic Agent Systems">
+  <defs>
+    <clipPath id="hero-light-clip">
+      <rect x="0.5" y="0.5" width="799" height="217" rx="6" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-light-clip)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="800" height="218" fill="#FFFFFF" />
+
+    <!-- Right Public Proof Ledger Surface -->
+    <rect x="518" y="38" width="282" height="140" fill="#F6F8FA" />
+
+    <!-- Bottom Provenance Strip Surface -->
+    <rect x="0" y="178" width="800" height="40" fill="#F6F8FA" />
+
+    <!-- Top-Left Swiss Accent Rule -->
+    <rect x="24" y="0.5" width="52" height="3" fill="#0969DA" />
+
+    <!-- Orthogonal Structural Hairlines -->
+    <line x1="0" y1="38" x2="800" y2="38" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="518" y1="38" x2="518" y2="178" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="518" y1="84.5" x2="800" y2="84.5" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="518" y1="131" x2="800" y2="131" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="0" y1="178" x2="800" y2="178" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+
+    <!-- Top Eyebrow Bar -->
+    <text x="24" y="23.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.04em" fill="#57606A">FANG // AI PRODUCT ENGINEER &amp; AGENT SYSTEMS</text>
+    <text x="776" y="23.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.03em" fill="#57606A">BEIJING / UIBE '27 / WISDOMPRIME.COM</text>
+
+    <!-- Left Editorial Column -->
+    <text x="24" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="#1F2328">Deterministic Code for Hard Constraints.</text>
+    <text x="24" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#57606A">LLMs for ambiguity, intent parsing, and synthesis.</text>
+    <text x="24" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#57606A">Local-first agent systems governed by explicit human consent</text>
+    <text x="24" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#57606A">and inspectable provenance &#8212; never runaway black boxes.</text>
+
+    <!-- Right Proof Ledger Row 1 -->
+    <rect x="536" y="58" width="6" height="6" fill="#1A7F37" />
+    <text x="550" y="65" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1F2328">27/27 PASS</text>
+    <text x="778" y="65" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#57606A">OAW 0.3 Conformance</text>
+
+    <!-- Right Proof Ledger Row 2 -->
+    <rect x="536" y="104.5" width="6" height="6" fill="#0969DA" />
+    <text x="550" y="111.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1F2328">0 DEPS</text>
+    <text x="778" y="111.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#57606A">Python / SQLite FTS5</text>
+
+    <!-- Right Proof Ledger Row 3 -->
+    <rect x="536" y="151" width="6" height="6" fill="#1A7F37" />
+    <text x="550" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1F2328">2 MERGED PRs</text>
+    <text x="778" y="158" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#57606A">agy-fast (6.4k+)</text>
+
+    <!-- Bottom Provenance Strip (balanced full width) -->
+    <text x="24" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.04em" fill="#57606A">PREVIOUSLY //</text>
+    <text x="776" y="202" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#57606A">LangAlpha (Fin-Agent Eval)  /  MiraclePlus (Founder Ops)  /  Tsinghua Research Inst. (Policy RPA)</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="799" height="217" rx="6" fill="none" stroke="#D0D7DE" stroke-width="1" />
+</svg>
